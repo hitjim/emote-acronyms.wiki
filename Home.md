@@ -10,6 +10,7 @@ The current syntax of proper Emotive Acronyms is as follows:
 This is the prefix of the Emotive Acronym.  It should describe any body language or action driven by the even to which the typist emotes.
 
 * **qetn** : queitly exhales through nostrils
+* **qgtn** : queitly giggle through nostrils
 * **faac** : folds arms across chest
 
 ## Modifier
