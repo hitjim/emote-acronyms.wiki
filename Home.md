@@ -12,11 +12,13 @@ This is the prefix of the Emotive Acronym.  It should describe any body language
 * **qetn** : queitly exhales through nostrils
 * **qgtn** : queitly giggle through nostrils
 * **faac** : folds arms across chest
+* **sg**   : sobs gently
 
 ## Modifier
 This is the suffix of the Emotive Acronym.  This portion is optional, yet encouraged.  As always, the more descriptive you are, the more honest you are, and the better your person becomes.
 
-* **wf** : while frowning
-* **ws** : while smiling
+* **wf**  : while frowning
+* **ws**  : while smiling
+* **bws** : (but) without shame 
 
 
