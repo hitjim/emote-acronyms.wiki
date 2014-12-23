@@ -20,5 +20,6 @@ This is the suffix of the Emotive Acronym.  This portion is optional, yet encour
 * **wf**  : while frowning
 * **ws**  : while smiling
 * **bws** : (but) without shame 
+* **fr**  : for real
 
 
