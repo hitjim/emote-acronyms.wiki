@@ -18,6 +18,7 @@ This is the prefix of the Emotive Acronym.  It should describe any body language
 This is the suffix of the Emotive Acronym.  This portion is optional, yet encouraged.  As always, the more descriptive you are, the more honest you are, and the better your person becomes.
 
 * **wf**  : while frowning
+* **wF**  : while Farting
 * **ws**  : while smiling
 * **bws** : (but) without shame 
 * **fr**  : for real
