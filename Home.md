@@ -1,5 +1,5 @@
 # Let us author a living document of sincere, verbose Emotive Acronyms.
-Grow Integrity through Honesty!
+Grow Integrity Through Honesty!
 
 ## Syntax
 The current syntax of proper Emotive Acronyms is as follows:
