@@ -13,6 +13,8 @@ This is the prefix of the Emotive Acronym.  It should describe any body language
 * **qgtn** : queitly giggle through nostrils
 * **faac** : folds arms across chest
 * **sg**   : sobs gently
+* **csu**  : cracks self up
+* **lol**  : laughs out loud
 
 ## Modifier
 This is the suffix of the Emotive Acronym.  This portion is optional, yet encouraged.  As always, the more descriptive you are, the more honest you are, and the better your person becomes.
@@ -22,5 +24,6 @@ This is the suffix of the Emotive Acronym.  This portion is optional, yet encour
 * **ws**  : while smiling
 * **bws** : (but) without shame 
 * **fr**  : for real
+* **is**  : in solitude
 
 
