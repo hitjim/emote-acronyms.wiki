@@ -14,6 +14,7 @@ This is the prefix of the Emotive Acronym.  It should describe any body language
 * **faac** : folds arms across chest
 * **sg**   : sobs gently
 * **csu**  : cracks self up
+* **loti** : laugh on the inside
 * **lol**  : laughs out loud
 
 ## Modifier
